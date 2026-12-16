@@ -1,17 +1,26 @@
+
+from pathlib import Path
+
 from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
+
 from core.search import search
-from core.storage import load_recipe
-from app.schema import SearchRequest, RecipeResult, SearchResponse
-from fastapi.middleware.cors import CORSMiddleware
+from app.schema import SearchResponse
+
 app = FastAPI(title="CurryScope API")
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["http://127.0.0.1:5500"],
-    allow_methods=["GET"],
-    allow_headers=["*"],
-)
+
 
 @app.get("/search", response_model=SearchResponse)
 def search_recipes(q: str, top_k: int = 5):
     results = search(q, top_k=top_k)
     return SearchResponse(query=q, results=results)
+
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+FRONTEND_DIR = BASE_DIR / "frontend"
+
+app.mount(
+    "/",
+    StaticFiles(directory=FRONTEND_DIR, html=True),
+    name="frontend"
+)
