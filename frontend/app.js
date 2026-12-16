@@ -10,7 +10,8 @@ searchButton.addEventListener('click',()=>{
 })
 async function fetchSearchResults(query){
     try{
-        const response=await fetch(`http://127.0.0.1:8000/search?q=${encodeURIComponent(query)}&top_k=5`);
+        const response=await fetch(`/search?q=${encodeURIComponent(query)}&top_k=5`);
+        //fetch(`/search?q=${encodeURIComponent(query)}&top_k=5`);
         // if(!response.ok){
         //     throw new Error('Network response was not ok');
         // }
