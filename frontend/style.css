@@ -1,3 +1,34 @@
+:root { --leaf:#1f4d36; --turmeric:#e8a317; --chilli:#b3361b; --rice:#fbfcf8; --ink:#17251d; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--rice); color:var(--ink); font:1.05rem/1.5 "Source Sans 3", system-ui, sans-serif; }
+header { background:var(--leaf); color:#fff; padding:clamp(2rem,7vw,4.5rem) 1rem 2rem; text-align:center; border-bottom:6px solid var(--turmeric); }
+h1, h2 { font-family:"Bricolage Grotesque", system-ui, sans-serif; line-height:1.15; }
+h1 { margin:0; font-size:clamp(2.4rem,8vw,4rem); font-weight:800; }
+h1 a { color:inherit; text-decoration:none; }
+.tagline { margin:.4rem 0 1.5rem; }
+form { display:flex; gap:.5rem; max-width:40rem; margin:0 auto; }
+input { flex:1; min-width:0; font:inherit; padding:.8rem 1rem; border:0; border-radius:10px; }
+button { font:inherit; cursor:pointer; }
+form button { background:var(--chilli); color:#fff; border:0; border-radius:10px; padding:0 1.4rem; font-weight:600; }
+.examples { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; margin-top:1rem; }
+.examples button { background:transparent; color:#fff; border:1px solid var(--turmeric); border-radius:99px; padding:.3rem .9rem; }
+.examples button:hover { background:var(--turmeric); color:var(--ink); }
+:focus-visible { outline:3px solid var(--turmeric); outline-offset:2px; }
+main { max-width:68rem; margin:0 auto; padding:1.5rem 1rem 3rem; }
+#status { text-align:center; }
+#results { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr)); gap:1.5rem; }
+.card { color:inherit; text-decoration:none; }
+.card img, .noimg { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:14px; background:#e3eade; }
+.card h2 { font-size:1.25rem; margin:.6rem 0 0; }
+.card:hover h2 { color:var(--chilli); text-decoration:underline; }
+
+
+
+
+
+
+
+
 /* body{
     font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     margin: 20px;
@@ -87,26 +118,3 @@ button.search-button:hover {
     margin-top: 10px;
     border-radius: 4px;
 }*/
-:root { --leaf:#1f4d36; --turmeric:#e8a317; --chilli:#b3361b; --rice:#fbfcf8; --ink:#17251d; }
-* { box-sizing: border-box; }
-body { margin:0; background:var(--rice); color:var(--ink); font:1.05rem/1.5 "Source Sans 3", system-ui, sans-serif; }
-header { background:var(--leaf); color:#fff; padding:clamp(2rem,7vw,4.5rem) 1rem 2rem; text-align:center; border-bottom:6px solid var(--turmeric); }
-h1, h2 { font-family:"Bricolage Grotesque", system-ui, sans-serif; line-height:1.15; }
-h1 { margin:0; font-size:clamp(2.4rem,8vw,4rem); font-weight:800; }
-h1 a { color:inherit; text-decoration:none; }
-.tagline { margin:.4rem 0 1.5rem; }
-form { display:flex; gap:.5rem; max-width:40rem; margin:0 auto; }
-input { flex:1; min-width:0; font:inherit; padding:.8rem 1rem; border:0; border-radius:10px; }
-button { font:inherit; cursor:pointer; }
-form button { background:var(--chilli); color:#fff; border:0; border-radius:10px; padding:0 1.4rem; font-weight:600; }
-.examples { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; margin-top:1rem; }
-.examples button { background:transparent; color:#fff; border:1px solid var(--turmeric); border-radius:99px; padding:.3rem .9rem; }
-.examples button:hover { background:var(--turmeric); color:var(--ink); }
-:focus-visible { outline:3px solid var(--turmeric); outline-offset:2px; }
-main { max-width:68rem; margin:0 auto; padding:1.5rem 1rem 3rem; }
-#status { text-align:center; }
-#results { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr)); gap:1.5rem; }
-.card { color:inherit; text-decoration:none; }
-.card img, .noimg { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:14px; background:#e3eade; }
-.card h2 { font-size:1.25rem; margin:.6rem 0 0; }
-.card:hover h2 { color:var(--chilli); text-decoration:underline; }
