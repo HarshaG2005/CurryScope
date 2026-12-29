@@ -1,21 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>CurryScope</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CurryScope | Sri Lankan recipe search</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>CurryScope</h1>
-    <div class="search-field">
-        <input id="search" type="text" placeholder="Search for recipes...">
-        <button class="search-button">Search</button>
+  <header>
+    <h1><a href="./">CurryScope</a></h1>
+    <p class="tagline">Find Sri Lankan recipes in English or Singlish.</p>
+    <form id="search-form" role="search">
+      <input id="search" type="search" placeholder="Try “isso hodi”" aria-label="Search recipes" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <div class="examples">
+      <button type="button">kukulmas curry</button>
+      <button type="button">isso hodi</button>
+      <button type="button">malu</button>
+      <button type="button">kiri</button>
     </div>
-    <div class="results-container"></div>
-
-    <script src="app.js"></script>
+  </header>
+  <main>
+    <p id="status" aria-live="polite"></p>
+    <div id="results"></div>
+  </main>
+  <footer style="text-align:center;padding:1.5rem 1rem">
+    <a href="https://github.com/HarshaG2005/curryscope" target="_blank" rel="noopener" style="color:var(--leaf)">View CurryScope on GitHub</a>
+  </footer>
+  <script src="app.js"></script>
 </body>
 </html>
