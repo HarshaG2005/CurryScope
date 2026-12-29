@@ -20,7 +20,8 @@
     "kiri topi":["milk toffee"],
     "milk toffee": ["kiri toffee"],
     "kiri the":["milk tea"],
-    "milk tea": ["kiri the"]
+    "milk tea": ["kiri the"],
+    "hodi":["curry"]
 
 
 }
